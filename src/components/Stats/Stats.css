@@ -1,0 +1,44 @@
+.stats{
+    background: #000;
+    color: white;
+    padding: 80px 60px;
+}
+
+.stats-container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.stats h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    color: #aaa;
+    margin-bottom: 50px;
+}
+
+.stats-grid{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.stat-box{
+    flex: 1;
+}
+
+.stat-box h1{
+    font-size: 64px;
+    margin: 0;
+}
+
+.stat-box h4{
+    margin: 10px 0;
+}
+
+.stat-box p{
+    color: #bbb;
+    font-size: 14px;
+}

@@ -1,0 +1,155 @@
+.d5-why-choose-us {
+    display: flex;
+    min-height: 800px;
+    width: 100%;
+    position: relative;
+    background-color: #fff;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.d5-split {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 100px;
+}
+
+.d5-left {
+    background-color: #000000;
+    color: #ffffff;
+    padding-left: 80px;
+}
+
+.d5-left-content {
+    max-width: 400px;
+}
+
+.d5-left-content h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.d5-left-content p {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+.d5-right {
+    background-color: #ffffff;
+    color: #333;
+    padding-left: 150px;
+}
+
+.d5-services-list {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.d5-service-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.d5-icon {
+    width: 60px;
+    height: 60px;
+    color: #666;
+    flex-shrink: 0;
+}
+
+.d5-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.d5-text h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.d5-text p {
+    font-size: 0.95rem;
+    color: #777;
+    line-height: 1.6;
+}
+
+.d5-overlapping-image {
+    position: absolute;
+    top: 65%;
+    margin-left: -10%;
+    transform: translateY(-50%);
+    width: 550px;
+    height: 650px;
+    z-index: 10;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.d5-overlapping-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 1400px) {
+    .d5-overlapping-image {
+        left: 25%;
+        width: 450px;
+        height: 550px;
+    }
+
+    .d5-right {
+        padding-left: 100px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .d5-why-choose-us {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .d5-split {
+        padding: 60px 40px;
+    }
+
+    .d5-left {
+        min-height: 400px;
+    }
+
+    .d5-right {
+        padding-top: 150px;
+
+    }
+
+    .d5-overlapping-image {
+        top: 400px;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 80%;
+        height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .d5-left-content h2 {
+        font-size: 2.2rem;
+    }
+
+    .d5-service-item {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .d5-icon {
+        width: 40px;
+        height: 40px;
+    }
+}

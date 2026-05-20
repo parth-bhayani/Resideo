@@ -1,0 +1,88 @@
+.membership-plans {
+  padding: 80px 10%;
+  background: #f8f8f8;
+  text-align: center;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.plan-card {
+  background: white;
+  padding: 50px 30px;
+  border-radius: 8px;
+  position: relative;
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.plan-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.plan-card.popular {
+  border-color: #c4732d;
+  box-shadow: 0 10px 30px rgba(196, 115, 45, 0.1);
+}
+
+.popular-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #333;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.plan-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 30px;
+  color: #c4732d;
+}
+
+.plan-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.plan-card h3 {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #1a1a1b;
+  margin-bottom: 25px;
+}
+
+.plan-details {
+  margin-bottom: 30px;
+}
+
+.plan-details p {
+  color: #333;
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin: 10px 0;
+}
+
+.plan-price h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #1a1a1b;
+}
+
+@media (max-width: 900px) {
+  .plans-grid {
+    grid-template-columns: 1fr;
+    max-width: 450px;
+  }
+}

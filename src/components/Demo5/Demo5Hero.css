@@ -1,0 +1,188 @@
+.demo5-hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=2000&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.hero-main-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+}
+
+.text-overlay {
+    max-width: 800px;
+}
+
+.hero-title {
+    color: #fff;
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.hero-stats {
+    color: #fff;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.hero-thumbnails {
+    display: flex;
+    gap: 15px;
+}
+
+.thumb-item {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.thumb-item:hover {
+    transform: translateY(-5px);
+}
+
+.thumb-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-bottom-bar {
+    height: 160px;
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+}
+
+.price-tag {
+    background-color: #a67c52; /* Brown/Tan color from image */
+    flex: 0 0 500px;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+    color: #fff;
+    position: relative;
+}
+
+.price-tag::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 100px;
+    background-color: rgba(0,0,0,0.1);
+}
+
+.price-content .price {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.view-details {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.view-details .line {
+    width: 60px;
+    height: 2px;
+    background-color: #fff;
+}
+
+.slide-counter {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    background: transparent;
+}
+
+.nav-controls {
+    flex: 0 0 300px;
+    background-color: #000000;
+    display: flex;
+    align-items: stretch;
+}
+
+.nav-btn {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
+.nav-btn.prev {
+    border-right: 1px solid rgba(255,255,255,0.1);
+}
+
+@media (max-width: 1200px) {
+    .price-tag {
+        flex: 0 0 400px;
+        padding-left: 40px;
+    }
+    
+    .hero-main-content {
+        padding: 0 40px;
+    }
+}
+
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .hero-bottom-bar {
+        flex-direction: column;
+        height: auto;
+    }
+    
+    .price-tag, .slide-counter, .nav-controls {
+        flex: 1;
+        width: 100%;
+        height: 100px;
+        padding: 0 20px;
+    }
+    
+    .price-tag {
+        justify-content: center;
+        padding-left: 0;
+    }
+    
+    .price-tag::after {
+        display: none;
+    }
+}

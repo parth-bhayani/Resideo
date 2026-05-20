@@ -1,0 +1,169 @@
+.demo6-why-choose-us {
+    display: flex;
+    padding: 100px 0;
+    width: 100%;
+    background-color: #f9f9f9;
+    position: relative;
+    overflow: hidden;
+}
+
+.wcu-left {
+    flex: 4;
+    position: relative;
+    min-height: 500px;
+}
+
+.wcu-left-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.wcu-left-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.wcu-left-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.wcu-left-content {
+    position: relative;
+    z-index: 2;
+    padding: 80px;
+    color: #ffffff;
+}
+
+.wcu-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.wcu-subtitle {
+    font-size: 1.1rem;
+    opacity: 0.8;
+    margin-bottom: 3rem;
+}
+
+.wcu-contact {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    cursor: pointer;
+}
+
+.contact-text {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+}
+
+.contact-line {
+    width: 40px;
+    height: 1px;
+    background-color: #ffffff;
+}
+
+.wcu-right {
+    flex: 6;
+    padding: 0 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #ffffff;
+}
+
+.wcu-cards {
+    display: flex;
+    gap: 30px;
+    margin-top: -50px; /* Overlap effect if desired, but image shows them next to it */
+    position: relative;
+    z-index: 5;
+}
+
+.wcu-card {
+    flex: 1;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 50px 30px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.wcu-card:hover {
+    transform: translateY(-10px);
+}
+
+.wcu-card-icon {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.wcu-card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.wcu-card-desc {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+.wcu-nav {
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+    justify-content: center;
+}
+
+.wcu-nav-btn {
+    background: none;
+    border: none;
+    color: #999999;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.wcu-nav-btn:hover {
+    color: #000000;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .wcu-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .wcu-card {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .demo6-why-choose-us {
+        flex-direction: column;
+    }
+    .wcu-left {
+        min-height: 300px;
+    }
+    .wcu-right {
+        padding: 50px 20px;
+    }
+}

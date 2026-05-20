@@ -1,0 +1,132 @@
+.demo2-why-choose-us {
+    padding: 100px 0;
+    background-color: #fff;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.demo2-wcu-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.wcu-header {
+    margin-bottom: 60px;
+}
+
+.wcu-header h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 10px 0;
+    letter-spacing: -1px;
+}
+
+.wcu-header p {
+    font-size: 18px;
+    color: #666;
+    margin: 0;
+}
+
+.wcu-content {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.wcu-image {
+    flex: 1;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+
+.wcu-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.wcu-image:hover img {
+    transform: scale(1.05);
+}
+
+.wcu-features {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.wcu-feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.wcu-icon-box {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a1a1a;
+    background: #f8f9fa;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.wcu-feature-item:hover .wcu-icon-box {
+    background: #ff5a3c;
+    color: #fff;
+    transform: rotateY(180deg);
+}
+
+.wcu-icon-box svg {
+    width: 32px;
+    height: 32px;
+}
+
+.wcu-text h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 8px 0;
+}
+
+.wcu-text p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+    max-width: 400px;
+}
+
+/* Response for tablets and mobile */
+@media (max-width: 1024px) {
+    .wcu-content {
+        gap: 40px;
+    }
+    .wcu-header h2 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .demo2-why-choose-us {
+        padding: 60px 0;
+    }
+    .wcu-content {
+        flex-direction: column;
+        gap: 50px;
+    }
+    .wcu-image {
+        width: 100%;
+    }
+    .wcu-header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+}

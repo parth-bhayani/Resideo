@@ -1,0 +1,150 @@
+.demo11-info-sections {
+  width: 100%;
+  background: #fff;
+}
+
+/* Alternating rows */
+.demo11-info-row {
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  gap: 80px;
+}
+
+.demo11-info-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.demo11-info-img {
+  flex: 0 0 42%;
+  max-width: 42%;
+}
+
+.demo11-info-img img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+.demo11-info-text {
+  flex: 1;
+}
+
+.demo11-info-text h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 16px;
+  font-family: 'Playfair Display', serif;
+  line-height: 1.3;
+}
+
+.demo11-info-text p {
+  font-size: 0.88rem;
+  color: #777;
+  line-height: 1.8;
+  margin: 0 0 28px;
+  max-width: 360px;
+}
+
+.demo11-info-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #1ab5a3;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  transition: gap 0.3s ease;
+}
+
+.demo11-info-link:hover {
+  gap: 22px;
+}
+
+.demo11-info-link .link-line {
+  width: 40px;
+  height: 2px;
+  background: #1ab5a3;
+  display: inline-block;
+}
+
+/* CTA bottom section */
+.demo11-cta-bottom {
+  padding: 80px 5% 90px;
+  text-align: center;
+  border-top: 1px solid #f0f0f0;
+}
+
+.demo11-cta-bottom h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 20px;
+  font-family: 'Playfair Display', serif;
+  line-height: 1.3;
+}
+
+.demo11-cta-bottom p {
+  font-size: 0.9rem;
+  color: #888;
+  line-height: 1.8;
+  max-width: 480px;
+  margin: 0 auto 36px;
+}
+
+.demo11-cta-bottom-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #1ab5a3;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  transition: gap 0.3s ease;
+}
+
+.demo11-cta-bottom-link:hover {
+  gap: 22px;
+}
+
+.demo11-cta-bottom-link .link-line {
+  width: 40px;
+  height: 2px;
+  background: #1ab5a3;
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .demo11-info-row,
+  .demo11-info-row.reverse {
+    flex-direction: column;
+    gap: 32px;
+    padding: 40px 5%;
+  }
+
+  .demo11-info-img {
+    flex: none;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .demo11-info-img img {
+    height: 240px;
+  }
+
+  .demo11-info-text p {
+    max-width: 100%;
+  }
+}

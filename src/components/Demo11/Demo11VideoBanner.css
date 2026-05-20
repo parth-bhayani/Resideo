@@ -1,0 +1,123 @@
+.demo11-video-banner {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 60px;
+}
+
+.demo11-video-banner-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=1920&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center bottom;
+  filter: brightness(1.05) saturate(0.85);
+}
+
+.demo11-video-banner-header {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.demo11-video-banner-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 10px;
+  font-family: 'Playfair Display', serif;
+}
+
+.demo11-video-banner-header p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+}
+
+.demo11-play-btn {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  margin-bottom: 80px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.demo11-play-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.2);
+}
+
+.demo11-play-btn svg {
+  width: 22px;
+  height: 22px;
+  color: #1a1a1a;
+  margin-left: 3px;
+}
+
+/* Modal */
+.demo11-video-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.82);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.demo11-video-modal {
+  position: relative;
+  width: 90%;
+  max-width: 860px;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.demo11-video-modal iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.demo11-video-modal-close {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .demo11-video-banner {
+    height: 360px;
+    padding-top: 40px;
+  }
+
+  .demo11-video-banner-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .demo11-play-btn {
+    margin-bottom: 40px;
+  }
+}

@@ -1,0 +1,213 @@
+.demo2-neighborhoods {
+    padding: 100px 0;
+    background: #f8f9fa;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.demo2-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.demo2-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.demo2-header .subtitle {
+    display: block;
+    color: #ff5a3c;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.demo2-header h2 {
+    font-size: 48px;
+    color: #1a1a1a;
+    font-weight: 800;
+    margin: 0 0 15px 0;
+    letter-spacing: -1px;
+}
+
+.demo2-header p {
+    font-size: 18px;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Bento Grid Layout */
+.neighborhoods-bent-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 350px);
+    gap: 24px;
+}
+
+.neighborhood-item {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    cursor: pointer;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+    animation-delay: var(--delay);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.neighborhood-item.large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.neighborhood-item:hover {
+    transform: translateY(-10px) scale(1.01);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.image-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.neighborhood-item:hover .image-wrapper img {
+    transform: scale(1.1);
+}
+
+.overlay-gradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        180deg, 
+        rgba(0, 0, 0, 0) 0%, 
+        rgba(0, 0, 0, 0.2) 50%, 
+        rgba(0, 0, 0, 0.8) 100%
+    );
+}
+
+.content-box {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px;
+    color: #fff;
+    z-index: 2;
+    transition: transform 0.4s ease;
+}
+
+.stats-tag {
+    display: inline-block;
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.content-box h3 {
+    font-size: 28px;
+    margin: 0 0 5px 0;
+    font-weight: 700;
+}
+
+.neighborhood-item.small .content-box h3 {
+    font-size: 22px;
+}
+
+.content-box p {
+    font-size: 16px;
+    margin: 0;
+    opacity: 0.8;
+}
+
+.explore-btn {
+    margin-top: 20px;
+    background: #ff5a3c;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+}
+
+.neighborhood-item:hover .explore-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.explore-btn:hover {
+    background: #e04a2f;
+    gap: 15px;
+}
+
+/* Responsiveness */
+@media (max-width: 1200px) {
+    .neighborhoods-bent-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+    }
+    .neighborhood-item.large {
+        grid-row: span 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .demo2-container {
+        padding: 0 20px;
+    }
+    .demo2-header h2 {
+        font-size: 32px;
+    }
+    .neighborhoods-bent-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .neighborhood-item.large {
+        grid-column: span 1;
+    }
+    .neighborhood-item {
+        height: 300px;
+    }
+}

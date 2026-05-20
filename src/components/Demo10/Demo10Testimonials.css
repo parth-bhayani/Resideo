@@ -1,0 +1,81 @@
+.demo10-testimonials {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.demo10-testimonials-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 0.6s ease;
+}
+
+.demo10-testimonials-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.demo10-testimonial-card {
+  position: relative;
+  z-index: 2;
+  background: rgba(10, 10, 10, 0.88);
+  padding: 36px 36px 30px;
+  max-width: 340px;
+  margin-left: 8%;
+}
+
+.demo10-testimonial-card h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 16px;
+  font-family: 'Playfair Display', serif;
+}
+
+.demo10-testimonial-card p {
+  font-size: 0.88rem;
+  color: #ccc;
+  line-height: 1.8;
+  margin: 0 0 28px;
+}
+
+.demo10-testimonial-dots {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.demo10-testimonial-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.5px solid #fff;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s ease;
+}
+
+.demo10-testimonial-dot.active {
+  background: #fff;
+}
+
+@media (max-width: 640px) {
+  .demo10-testimonials {
+    height: auto;
+    padding: 60px 0;
+    align-items: flex-end;
+  }
+
+  .demo10-testimonial-card {
+    margin: 0 5%;
+    max-width: 100%;
+  }
+}

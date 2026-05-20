@@ -1,0 +1,211 @@
+.demo3-page {
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.demo3-section {
+    padding: 100px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    text-align: center;
+    color: #777;
+    margin-bottom: 60px;
+}
+
+/* Property Grid */
+.properties-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.property-card {
+    background: #fff;
+    border: 1px solid #eee;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.property-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.card-image {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.card-price {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.card-info {
+    padding: 30px;
+}
+
+.card-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.card-info p {
+    color: #777;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 20px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #333;
+    cursor: pointer;
+}
+
+.card-footer .arrow {
+    transition: transform 0.3s ease;
+}
+
+.card-footer:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* Services */
+.services {
+    background-color: #f9f9f9;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+}
+
+.service-item {
+    text-align: center;
+}
+
+.service-item .icon {
+    font-size: 3rem;
+    margin-bottom: 25px;
+    display: block;
+}
+
+.service-item h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.service-item p {
+    color: #777;
+    line-height: 1.6;
+}
+
+/* Promo */
+.demo3-promo {
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+}
+
+.promo-bg {
+    width: 100%;
+    height: 100%;
+    background-image: url('https://images.unsplash.com/photo-1516156008625-3a9d6067fad5?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.promo-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.promo-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: #fff;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.promo-content h2 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.promo-content p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.promo-btn {
+    padding: 18px 45px;
+    background-color: #fff;
+    color: #333;
+    border: none;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.promo-btn:hover {
+    background-color: #eee;
+    transform: scale(1.05);
+}
+
+@media (max-width: 991px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .promo-content h2 {
+        font-size: 2.5rem;
+    }
+}

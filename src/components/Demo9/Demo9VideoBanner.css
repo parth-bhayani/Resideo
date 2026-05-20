@@ -1,0 +1,125 @@
+.demo9-video-banner {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.demo9-video-banner-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1920&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center top;
+  filter: brightness(0.92);
+}
+
+.demo9-video-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(210, 185, 155, 0.45);
+}
+
+.demo9-video-banner-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px;
+}
+
+.demo9-video-banner-content h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+}
+
+.demo9-video-banner-content p {
+  font-size: 0.9rem;
+  color: #333;
+  margin: 0;
+  max-width: 520px;
+  line-height: 1.6;
+}
+
+.demo9-play-btn {
+  margin-top: 20px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.demo9-play-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.2);
+}
+
+.demo9-play-btn svg {
+  width: 22px;
+  height: 22px;
+  color: #1a1a1a;
+  margin-left: 3px;
+}
+
+/* Video modal */
+.demo9-video-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.82);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.demo9-video-modal {
+  position: relative;
+  width: 90%;
+  max-width: 860px;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.demo9-video-modal iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.demo9-video-modal-close {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .demo9-video-banner {
+    height: 320px;
+  }
+
+  .demo9-video-banner-content h2 {
+    font-size: 1.4rem;
+  }
+}

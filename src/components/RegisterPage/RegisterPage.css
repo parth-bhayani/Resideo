@@ -1,0 +1,163 @@
+.register-page {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8fafc;
+    padding: 60px 20px;
+}
+
+.register-container {
+    width: 100%;
+    max-width: 520px;
+    background: white;
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    animation: fadeSlideUp 0.5s ease forwards;
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.register-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.register-header h1 {
+    font-size: 32px;
+    color: #0f172a;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.register-header p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.register-row {
+    display: flex;
+    gap: 16px;
+}
+
+.register-row .input-group {
+    flex: 1;
+}
+
+.register-form .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.register-form .input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.register-form .input-group input {
+    padding: 14px 16px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 15px;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s ease;
+    outline: none;
+    background: #f8fafc;
+}
+
+.register-form .input-group input:focus {
+    border-color: #ff5a3c;
+    box-shadow: 0 0 0 4px rgba(255, 90, 60, 0.1);
+    background: #fff;
+}
+
+.terms-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.terms-check a {
+    color: #ff5a3c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.terms-check a:hover {
+    text-decoration: underline;
+}
+
+.register-submit-btn {
+    background: linear-gradient(135deg, #ff5a3c, #e84a2f);
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-top: 5px;
+}
+
+.register-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 90, 60, 0.3);
+}
+
+.register-submit-btn:active {
+    transform: translateY(0);
+}
+
+.register-footer {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.register-footer a {
+    color: #ff5a3c;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.2s ease;
+}
+
+.register-footer a:hover {
+    color: #e84a2f;
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+    .register-container {
+        padding: 40px 25px;
+    }
+    .register-row {
+        flex-direction: column;
+        gap: 22px;
+    }
+}

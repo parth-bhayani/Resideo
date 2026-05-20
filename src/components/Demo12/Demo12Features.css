@@ -1,0 +1,61 @@
+.demo12-features {
+  width: 100%;
+  padding: 70px 6%;
+  background: #f4f4f4;
+}
+
+.demo12-features-header {
+  margin-bottom: 48px;
+}
+
+.demo12-features-header h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+}
+
+.demo12-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.demo12-feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.demo12-feature-icon {
+  width: 72px;
+  height: 72px;
+  margin-bottom: 20px;
+}
+
+.demo12-feature-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.demo12-feature-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 8px;
+}
+
+.demo12-feature-card p {
+  font-size: 0.85rem;
+  color: #888;
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .demo12-features-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

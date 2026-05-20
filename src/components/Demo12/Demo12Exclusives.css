@@ -1,0 +1,96 @@
+.demo12-exclusives {
+  width: 100%;
+  padding: 70px 6%;
+  background: #f4f4f4;
+}
+
+.demo12-exclusives-header {
+  margin-bottom: 36px;
+}
+
+.demo12-exclusives-header h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 8px;
+  font-family: 'Playfair Display', serif;
+}
+
+.demo12-exclusives-header p {
+  font-size: 0.88rem;
+  color: #999;
+  margin: 0;
+}
+
+.demo12-exclusives-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.demo12-exclusive-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  cursor: pointer;
+  aspect-ratio: 4 / 3;
+}
+
+.demo12-exclusive-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.demo12-exclusive-card:hover img {
+  transform: scale(1.06);
+}
+
+.demo12-exclusive-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.1) 55%, transparent 100%);
+}
+
+.demo12-exclusive-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 18px 16px;
+  color: #fff;
+}
+
+.demo12-exclusive-info .prop-name {
+  font-size: 0.82rem;
+  font-weight: 500;
+  margin-bottom: 4px;
+  opacity: 0.9;
+}
+
+.demo12-exclusive-info .prop-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+
+.demo12-exclusive-info .prop-meta {
+  font-size: 0.72rem;
+  opacity: 0.75;
+  letter-spacing: 0.3px;
+}
+
+@media (max-width: 900px) {
+  .demo12-exclusives-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .demo12-exclusives-grid {
+    grid-template-columns: 1fr;
+  }
+}
